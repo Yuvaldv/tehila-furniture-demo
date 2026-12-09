@@ -28,7 +28,7 @@ mark.hl { background: linear-gradient(transparent 60%, var(--hl) 60%); color: in
 .cloth__fab { position: absolute; inset: 0; overflow: hidden; will-change: clip-path; }
 .cloth__fab img { transform: translateY(var(--cy, 0%)) scale(1.08); will-change: transform; }
 .cloth__fab::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(250deg, rgba(20,6,8,.55), rgba(20,6,8,.15) 60%); }
-.cloth__hem { position: absolute; z-index: 1; left: 0; right: 0; height: 34%; top: calc(var(--b, 112%) - 34%); background: linear-gradient(180deg, transparent, rgba(12,3,5,.55) 85%, rgba(255,220,220,.12)); }
+.cloth__hem { position: absolute; z-index: 1; left: 0; right: 0; height: 34%; top: calc(var(--b, 112%) - 34%); background: linear-gradient(180deg, transparent, rgba(12,3,5,.5)); }
 .hero__copy { position: absolute; z-index: 3; right: var(--pad); top: 50%; translate: 0 -46%; width: min(580px, 42vw); color: #f8efe6; text-shadow: 0 2px 24px rgba(10,4,4,.35); }
 .hero__kicker { color: #f0c49c; font-weight: 700; letter-spacing: .14em; font-size: 13.5px; }
 .hero h1 { margin-top: 12px; font-family: var(--display); font-weight: 400; font-size: clamp(52px, 5.8vw, 100px); line-height: 1.02; color: inherit; }
